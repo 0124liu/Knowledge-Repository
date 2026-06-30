@@ -25,8 +25,6 @@ knowledge-springboot-project
 ├─ rocketmq-broker.conf
 ├─ docs/
 │  ├─ database.sql
-│  ├─ knowledge-code-explanation.md
-│  └─ rocketmq-debug-summary.md
 └─ src/
    ├─ main/
    │  ├─ java/com/money/
